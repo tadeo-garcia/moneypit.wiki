@@ -10,7 +10,7 @@
 
 #### Home Page (09/29/20)
 
-#### Create A Project 
+#### Search / Categories 
 
 #### Individual Project Page (09/29/20)
 
