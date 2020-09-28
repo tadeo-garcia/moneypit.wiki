@@ -27,5 +27,5 @@ The following will render in the App between NavBar and Footer:
 * /projects/:category
   * Displays A Grid of Projects Sorted by Category
 
-* /user
+* /user/:id
   * Displays Details about a User and their backed Projects
