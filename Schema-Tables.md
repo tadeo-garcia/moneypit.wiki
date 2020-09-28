@@ -1,4 +1,4 @@
-## Users
+## User
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
@@ -11,7 +11,7 @@
 | updated_at    | datetime    | not null                  |
 
 
-## Projects
+## Project
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
@@ -25,4 +25,37 @@
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
-projects belongs_to users (foreignKey owner_id)
+project belongs_to users (foreignKey owner_id)
+project belongs_to category (foreignKey category_id)
+
+## Pledge
+| Column Name   | Data Type   | Details                   |
+|-----------    | ----------- | ------------------------- |  
+| id            | integer     | not null, primary key     |
+| project_id    | integer     | not null                  |
+| backer_id     | integer     | not null                  |
+| reward_id     | integer     | not null                  |
+| pledge_amt    | integer     | not null                  |
+| funding_goal  | integer     | not null, default(0)      |
+| pledge_date   | datetime    | default(current_timestamp |
+| created_at    | datetime    | not null                  |
+| updated_at    | datetime    | not null                  |
+
+pledge belongs_to user (foreignKey backer_id)
+pledge belongs_to user (foreignKey project_id)
+
+## Reward
+| Column Name   | Data Type   | Details                   |
+|-----------    | ----------- | ------------------------- |  
+| id            | integer     | not null, primary key     |
+| project_id    | integer     | not null                  |
+| min_donation  | integer     | not null                  |
+| title         | string      | not null                  |
+| picture       | string      | not null                  |
+| description   | string      | not null                  |
+| del_month     | string      | not null                  |
+| del_year      | int         | not null                  |
+| updated_at    | datetime    | not null                  |
+
+reward belongs_to project (foreignKey project_id)
+
