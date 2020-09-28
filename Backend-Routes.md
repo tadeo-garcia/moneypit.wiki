@@ -21,9 +21,9 @@
 - Create New Project
     - Post /api/projects 
 - Delete Project
-    -Delete /api/projects/:project_id
+    - Delete /api/projects/:project_id
 - Update Project
-    -Patch /api/projects/:project_id 
+    - Patch /api/projects/:project_id 
 
 ### Categories
 
