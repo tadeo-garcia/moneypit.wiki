@@ -16,7 +16,7 @@ user has_many rewards(through user_rewards)
 | id            | integer     | not null, primary key     |
 | owner_id      | integer     | not null                  |
 | description   | string      | not null                  |
-| organization  | string      | not null                  |
+| organization  | string      |                  |
 | location      | string      | not null                  |
 | category_id   | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
@@ -34,7 +34,7 @@ project belongs_to category (foreignKey category_id)
 | id            | integer     | not null, primary key     |
 | project_id    | integer     | not null                  |
 | backer_id     | integer     | not null                  |
-| reward_id     | integer     | nullable                  |
+| reward_id     | integer     |                   |
 | pledge_amt    | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
 | pledge_date   | datetime    | default(current_timestamp)|
