@@ -4,181 +4,137 @@
   1: {
       id: 1,
       email: emailaddress@gmail.com,
-      firstName: null,
-      lastName: null,
-      age: 40,
-      created_at: 202008041224,
-      updated_at: 202008041224
      },
   2: {
       id: 2,
-      email: demo@tacktivity.com,
-      firstName: null,
-      lastName: null,
-      age: 30,
-      created_at: 202008041224,
-      updated_at: 202008041224
+      email: demo@moneypit.com,
      },
   3: {
       id: 3,
-      firstName: null,
-      lastName: null,
       email: jondoe@gmail.com,
      },
 ```
 }
- *There will be A LOT of tacks - here are a few examples*
-  - tacks: {
+  - projects: {
 ```
   1: {
       id: 1,
-      title: "Running around",
-      description: "Runners run the world.",
-      website: "https://www.running.com",
-      categoryId: 3,
-      tackImage: "url-based-image",
-      userId: 4;
+      owner_id: 1
+      description: "New phone app for iPhone and Android based phones.",
+      organization: "Two Guys and a Phone App",
+      location: "Seattle, WA",
+      category_id: 2,
+      funding_goal: 40000
+      launch_Date: 20200918,
+      vid_link: https://www.youtube.com/video/fiwjeof13f
       created_at: 202008041224,
       updated_at: 202008041224
      },
   2: {
       id: 2,
-      title: "Pile",
-      description: "Bunch of stuff.",
-      website: "https://www.stuff.com/photos/1233",
-      categoryId: 10,
-      tackImage: "url-based-image",
-      userId: 1,
+      owner_id: 10
+      description: "Compact washer and dryer for studio apartments.",
+      organization: "Compact Stuff, Inc",
+      location: "San Francisco, CA",
+      category_id: 4,
+      funding_goal: 150000
+      launch_Date: 20200828,
+      vid_link: https://www.youtube.com/video/washer328r98f
       created_at: 202008041224,
       updated_at: 202008041224
      },
   3: {
       id: 3,
-      title: "Preperation",
-      description: "How do you prepare for a big game?",
-      website: "https://www.prepaware.com/tactics/preperation/meditation.jpg",
-      categoryId: 21,
-      tackImage: "url-based-image",
-      userId: null,
+      owner_id: 7
+      description: "Portable speaker with inflatable bottom for pools.",
+      organization: "Speakers On-The-Go",
+      location: "New York, NY",
+      category_id: 8,
+      funding_goal: 250,000,
+      launch_Date: 20201001,
+      vid_link: https://www.youtube.com/video/fasdf2q38792
       created_at: 202008041224,
       updated_at: 202008041224
      },
 ```
 }
-  - boards {
+  - pledges {
 ```
   1: {
       id: 1,
-      title: "Creative Ideas",
-      userId: 1,
+      project_id: 2, 
+      backer_id: 1,
+      reward_id: 10,
+      pledge_amt: 40,
+      funding_goal: 40000,
+      pledge_date: 20200929,
       created_at: 202008041224,
       updated_at: 202008041224
      },
   2: {
       id: 2,
-      title: "Kids Activities",
-      userId: 1,
+      project_id: 2, 
+      backer_id: 1,
+      reward_id: 10,
+      pledge_amt: 60,
+      funding_goal: 150000,
+      pledge_date: 20201001,
       created_at: 202008041224,
       updated_at: 202008041224
      },
   3: {
       id: 3,
-      title: "Cars",
-      userId: 3,
+      project_id: 3, 
+      backer_id: 2,
+      reward_id: 20,
+      pledge_amt: 40,
+      funding_goal: 250000,
+      pledge_date: 20200929,
       created_at: 202008041224,
-      updated_at: 202008085486,
+      updated_at: 202008041224
      },
-  4: {
-      id: 4,
-      title: "Old School",
-      userId: 4,
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     }
 ```
 }
-  - boardTacks {
+  - rewards {
 ```
   1: {
       id: 1,
-      boardId: 1,
-      tackId: 2,
+      project_id: 1,
+      min_donation: 40,
+      title: "The App",
+      picture: app_example.png,
+      description: "Get the app for a discounted price with this pledge.",
+      del_month: "February",
+      del_year: "2021",
       created_at: 202008041224,
       updated_at: 202008085486,
      }
   2: {
-      id: 1,
-      boardId: 1,
-      tackId: 3,
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     }
-  3: {
-      id: 1,
-      boardId: 2,
-      tackId: 1,
+      id: 2,
+      project_id: 1,
+      min_donation: 60,
+      title: "Washer and Dryer",
+      picture: washer_dryer.png,
+      description: "Get the washer and dryer at a discounted price.",
+      del_month: "April",
+      del_year: "2021",
       created_at: 202008041224,
       updated_at: 202008085486,
      }
 ```
 }
-  - categories {
+  - user_rewards {
 ```
   1: {
       id: 1,
-      name: 'cars',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     },
-  2: {
-      id: 1,
-      name: 'beer',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     },
-  3: {
-      id: 1,
-      name: 'coffee mugs',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     },
-  4: {
-      id: 1,
-      name: 'rabbits',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     },
-```
-}
-  - images {
-```
-  1: {
-      id: 1,
-      objectId: 234,
-      url: 'https://www.fixit.com/withahammer',
-      created_at: 202008041224,
-      updated_at: 202008085486,
+      project_id: 1,
+      user_id: 2,
      },
   2: {
       id: 2,
-      objectId: 1245,
-      url: 'https://www.pictures.com/ofelephants/withtheirbabies',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     }
-  3: {
-      id: 3,
-      objectId: 234,
-      url: 'https://www.favoritesuperhero.com/batman-or-superman',
-      created_at: 202008041224,
-      updated_at: 202008085486,
+      project_id: 2,
+      user_id: 3,
      },
-  4: {
-      id: 4,
-      objectId: 12,
-      url: 'https://www.trouble.com/with-a-gobblin',
-      created_at: 202008041224,
-      updated_at: 202008085486,
-     }
 ```
+}
 }
