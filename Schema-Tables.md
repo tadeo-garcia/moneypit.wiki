@@ -4,8 +4,6 @@
 | id            | integer     | not null, primary key     |
 | email         | string      | not null                  |
 | username      | string      | not null, indexed         |
-| last_name     | string      | not null                  |
-| first_name    | string      | not null                  |
 | password      | string      | not null                  |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
@@ -38,7 +36,7 @@ project belongs_to category (foreignKey category_id)
 | reward_id     | integer     | not null                  |
 | pledge_amt    | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
-| pledge_date   | datetime    | default(current_timestamp |
+| pledge_date   | datetime    | default(current_timestamp)|
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
@@ -69,3 +67,5 @@ reward belongs_to project (foreignKey project_id)
 | project_id    | integer     | not null                  |
 | owner_id      | integer     | not null                  |
 
+earned_reward belongs_to project (foreignKey project_id)
+earned_reward belongs_to user (foreignKey owner_id)
