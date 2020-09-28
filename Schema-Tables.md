@@ -8,6 +8,7 @@
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
+user has_many rewards(through user_rewards)
 
 ## Project
 | Column Name   | Data Type   | Details                   |
@@ -61,10 +62,10 @@ pledge belongs_to project (foreignKey project_id)
 
 reward belongs_to project (foreignKey project_id)
 
-reward has_many user (through earned_rewards)
+reward has_many user (through user_reward)
 
 
-## user_reward
+## User_reward
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
