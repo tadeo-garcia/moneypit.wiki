@@ -137,3 +137,17 @@
      },
 ```
 }
+  - sessions {
+```
+  1: {
+      id: 1,
+      email: demo@moneypit.com,
+      username: DemoAccount,
+      created_at: 202008041224,
+     },
+  2: {
+      id: 2,
+      email: jondoe@gmail.com,
+      username: Jonny
+      created_at: 202008041224, 
+}
