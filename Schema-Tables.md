@@ -29,6 +29,12 @@ project belongs_to users (foreignKey owner_id)
 
 project belongs_to category (foreignKey category_id)
 
+## Category
+| Column Name   | Data Type   | Details                   |
+|-----------    | ----------- | ------------------------- |  
+| id            | integer     | not null, primary key     |
+| title         | string      | not null                  |
+
 ## Pledge
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
