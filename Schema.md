@@ -42,6 +42,7 @@ CREATE TABLE rewards (
   project_id int NOT NULL,
   minimum_donation int NOT NULL,
   title varchar(50) NOT NULL,
+  picture varchar,
   description varchar(1000) NOT NULL,
   delivery_month varchar NOT NULL,
   delivery_year int NOT NULL,
@@ -49,5 +50,8 @@ CREATE TABLE rewards (
 ) ;
 
 CREATE TABLE earned_rewards (
+  project_id int NOT NULL,
+  owner_id int NOT NULL,
   FOREIGN KEY (project_id) REFERENCES project(id)
+  FOREIGN KEY (owner_id) REFERENCES registered_user(id),
 ) ;
