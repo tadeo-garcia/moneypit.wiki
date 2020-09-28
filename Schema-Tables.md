@@ -33,7 +33,7 @@ project belongs_to category (foreignKey category_id)
 | id            | integer     | not null, primary key     |
 | project_id    | integer     | not null                  |
 | backer_id     | integer     | not null                  |
-| reward_id     | integer     | not null                  |
+| reward_id     | integer     | nullable                  |
 | pledge_amt    | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
 | pledge_date   | datetime    | default(current_timestamp)|
@@ -42,7 +42,9 @@ project belongs_to category (foreignKey category_id)
 
 pledge belongs_to user (foreignKey backer_id)
 
-pledge belongs_to user (foreignKey project_id)
+pledge belongs_to project (foreignKey project_id)
+
+
 
 ## Reward
 | Column Name   | Data Type   | Details                   |
@@ -59,13 +61,16 @@ pledge belongs_to user (foreignKey project_id)
 
 reward belongs_to project (foreignKey project_id)
 
+reward has_many user (through earned_rewards)
 
-## Earned_reward
+
+## user_reward
 | Column Name   | Data Type   | Details                   |
 |-----------    | ----------- | ------------------------- |  
 | id            | integer     | not null, primary key     |
 | project_id    | integer     | not null                  |
-| owner_id      | integer     | not null                  |
+| user_id       | integer     | not null                  |
 
 earned_reward belongs_to project (foreignKey project_id)
-earned_reward belongs_to user (foreignKey owner_id)
+
+earned_reward belongs_to user (foreignKey user_id)
