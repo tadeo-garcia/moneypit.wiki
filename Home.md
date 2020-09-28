@@ -1,5 +1,5 @@
 ## **Welcome to the MoneyPit wiki!**
-#### MoneyPit is a clone of the popular crowfunding site, Kickstater
+#### [MoneyPit](https://moneypit.heroku.app) is a clone of the popular crowfunding site, [Kickstarter](www.kickstarter.com)
 ##### Create or Back a project!
 
 
