@@ -1,24 +1,29 @@
 CREATE TABLE registered_user (
   id int  NOT NULL,
-  login_id varchar(16) NOT NULL,
+  login_id varchar(16),
   last_name varchar(255) NOT NULL,
   first_name varchar(255) NOT NULL,
-  dob varchar(255) NULL,
+  dob date NOT NULL,
   primary_email varchar(64) NOT NULL, 
-  cell_number varchar(16)  NULL,
-  organization_name varchar(255) NULL,
   PRIMARY KEY (id)
 ) ;
 
 CREATE TABLE project (
   id int  NOT NULL,
   owner_id int NOT NULL,
+  organization_name varchar(255),
   title varchar(255) NOT NULL,
-  full_description text NULL,
-  attachment varchar,
-  pledge_goal int(10) NOT NULL default 0,
+  category_id int NOT NULL,
+  full_description text,
+  vid_link varchar NOT NULL,
+  funding_goal int(10) NOT NULL default 0,
+  location varchar,
+  project_image varchar,
+  launch_date date,
+  campaign_duration int NOT NULL,
   PRIMARY KEY (id),
-  FOREIGN KEY (owner_id) REFERENCES registered_user(id)
+  FOREIGN KEY (owner_id) REFERENCES registered_user(id),
+  FOREIGN KEY (category_id) REFERENCES category(id)
 ) ;
 
 
@@ -28,7 +33,6 @@ CREATE TABLE pledge (
   backer_id int NOT NULL,
   pledge_amount int(10) NOT NULL,
   pledge_date datetime NULL DEFAULT current_timestamp, 
-  backer_comments text NULL,
   PRIMARY KEY (id),
   FOREIGN KEY (backer_id) REFERENCES registered_user(id),
   FOREIGN KEY (project_id) REFERENCES project(id)
