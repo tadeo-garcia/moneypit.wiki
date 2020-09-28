@@ -23,10 +23,7 @@
       id: 3,
       firstName: null,
       lastName: null,
-      age: 28,
       email: jondoe@gmail.com,
-      created_at: 202008041224,
-      updated_at: 202008041224
      },
 ```
 }
