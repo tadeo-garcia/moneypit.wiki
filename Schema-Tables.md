@@ -21,6 +21,7 @@ user has_many rewards(through user_rewards)
 | category_id   | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
 | launch_date   | datetime    | not null                  |
+| end_date      | datetime    | not null                  |
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
