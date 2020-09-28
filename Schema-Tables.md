@@ -26,6 +26,7 @@
 | updated_at    | datetime    | not null                  |
 
 project belongs_to users (foreignKey owner_id)
+
 project belongs_to category (foreignKey category_id)
 
 ## Pledge
@@ -42,6 +43,7 @@ project belongs_to category (foreignKey category_id)
 | updated_at    | datetime    | not null                  |
 
 pledge belongs_to user (foreignKey backer_id)
+
 pledge belongs_to user (foreignKey project_id)
 
 ## Reward
@@ -58,4 +60,12 @@ pledge belongs_to user (foreignKey project_id)
 | updated_at    | datetime    | not null                  |
 
 reward belongs_to project (foreignKey project_id)
+
+
+## Earned_reward
+| Column Name   | Data Type   | Details                   |
+|-----------    | ----------- | ------------------------- |  
+| id            | integer     | not null, primary key     |
+| project_id    | integer     | not null                  |
+| owner_id      | integer     | not null                  |
 
