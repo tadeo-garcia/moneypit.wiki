@@ -1,14 +1,20 @@
 ### /
 - Get / 
     - Renders the landing page
-- Post /login 
-    - Submits the email credtials / password
-- Post /siginUp
-    - Submits the user name / email credtials / password
+- Post api/session
+    - Logging in
+    - Submits the email credentials / password
+- Post api/user
+    - Creating new user with Signup
+    - Submits the user name / email credentials / password
+- Delete api/session
+    - Logout user
 <br />
 
+### /pledge
+
 ### /search
-- Patch / 
+- Patch /
     - Update to display matched results
 <br />
 
