@@ -38,3 +38,16 @@ CREATE TABLE pledge (
   FOREIGN KEY (project_id) REFERENCES project(id)
 ) ;
 
+CREATE TABLE rewards (
+  project_id int NOT NULL,
+  minimum_donation int NOT NULL,
+  title varchar(50) NOT NULL,
+  description varchar(1000) NOT NULL,
+  delivery_month varchar NOT NULL,
+  delivery_year int NOT NULL,
+  FOREIGN KEY (project_id) REFERENCES project(id)
+) ;
+
+CREATE TABLE earned_rewards (
+  FOREIGN KEY (project_id) REFERENCES project(id)
+) ;
