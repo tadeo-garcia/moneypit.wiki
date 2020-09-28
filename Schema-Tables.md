@@ -45,7 +45,6 @@ project belongs_to category (foreignKey category_id)
 | reward_id     | integer     |                   |
 | pledge_amt    | integer     | not null                  |
 | funding_goal  | integer     | not null, default(0)      |
-| pledge_date   | datetime    | default(current_timestamp)|
 | created_at    | datetime    | not null                  |
 | updated_at    | datetime    | not null                  |
 
@@ -64,6 +63,7 @@ pledge belongs_to project (foreignKey project_id)
 | title         | string      | not null                  |
 | picture       | string      | not null                  |
 | description   | string      | not null                  |
+|reward_id | int | |
 | del_month     | string      | not null                  |
 | del_year      | int         | not null                  |
 | updated_at    | datetime    | not null                  |
@@ -80,6 +80,6 @@ reward has_many user (through user_reward)
 | project_id    | integer     | not null                  |
 | user_id       | integer     | not null                  |
 
-earned_reward belongs_to project (foreignKey project_id)
+user_reward belongs_to project (foreignKey project_id)
 
-earned_reward belongs_to user (foreignKey user_id)
+user_reward belongs_to user (foreignKey user_id)
